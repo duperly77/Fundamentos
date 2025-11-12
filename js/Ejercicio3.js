@@ -1,0 +1,7 @@
+document.getElementById("Pelicula_1").innerHTML="Inception:Un ladrón capaz de entrar en los sueños debe realizar el trabajo más difícil de su vida: implantar una idea en la mente de alguien. Un viaje visual y mental impresionante. "
+document.getElementById("Pelicula_2").innerHTML= "The Shawshank Redemption (Sueño de fuga): La historia de un hombre injustamente encarcelado que nunca pierde la esperanza. Una lección sobre amistad, paciencia y libertad. " 
+document.getElementById("Pelicula_3").innerHTML="Parasite (Parásitos):Dos familias de clases sociales opuestas se cruzan en una historia llena de humor negro, crítica social y giros sorprendentes. "
+document.getElementById("Pelicula_4").innerHTML="Gladiator:Un general romano traicionado busca venganza como gladiador. Épica, emotiva y con una de las mejores actuaciones de Russell Crowe. "
+document.getElementById("Pelicula_5").innerHTML="The Social Network : Cuenta cómo nació Facebook y muestra las tensiones entre ambición, traición y éxito en la era digital. "
+document.getElementById("Pelicula_6").innerHTML="Coco: Una animación encantadora sobre la familia, la música y la importancia de recordar a quienes amamos. Llena de emoción y colorido mexicano. "
+document.getElementById("Pelicula_7").innerHTML="Forrest Gump: Un hombre con un gran corazón y una mente sencilla vive momentos clave de la historia de Estados Unidos sin darse cuenta de su propia grandeza. Una historia emotiva, divertida y profundamente inspiradora."

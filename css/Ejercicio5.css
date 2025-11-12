@@ -1,0 +1,16 @@
+ body {
+            background-color: #93b8a6; 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            margin-top: 50px;
+        }
+
+        h1 {
+            color: #c7ced4; /* color del texto */
+            font-size: 2.5em; /* tamaño del encabezado */
+            background-color: #aec0c7; /* fondo del encabezado */
+            display: inline-block; /* se ajusta al contenido */
+            padding: 25px 100px; /* espacio interno */
+            border-radius: 10px; /* bordes redondeados */
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2); /* sombra suave */
+        }

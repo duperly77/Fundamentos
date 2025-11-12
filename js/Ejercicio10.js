@@ -1,0 +1,22 @@
+let persona1 = "Elon Musk";
+let persona2 = "Bernard Arnault";
+let persona3 = "Jeff Bezos";
+let persona4 = "Mark Zuckerberg";
+let persona5 = "Larry Ellison";
+let persona6 = "Warren Buffett";
+let persona7 = "Bill Gates";
+let persona8 = "Steve Ballmer";
+let persona9 = "Mukesh Ambani";
+let persona10 = "Larry Page";
+
+console.log("Las 10 personas más ricas del mundo son:");
+console.log("1. " + persona1);
+console.log("2. " + persona2);
+console.log("3. " + persona3);
+console.log("4. " + persona4);
+console.log("5. " + persona5);
+console.log("6. " + persona6);
+console.log("7. " + persona7);
+console.log("8. " + persona8);
+console.log("9. " + persona9);
+console.log("10. " + persona10);

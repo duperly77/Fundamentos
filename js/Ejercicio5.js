@@ -1,0 +1,1 @@
+document.getElementById("miEncabezado").innerHTML = "El número es: " + 42;

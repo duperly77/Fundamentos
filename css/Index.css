@@ -1,0 +1,154 @@
+*{
+    box-sizing:border-box ;
+}
+
+body{
+    background-color: rgb(231, 225, 217);
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1,
+h2{
+    color: rgb(75, 95, 43);
+}
+#ul{
+    list-style-type: none;
+    padding: 0;
+flex-grow: 10px;
+   flex-direction: column;
+    margin: 10px;
+}
+
+
+a{
+    display: flex;
+    width: 150px;
+    height: 80px;
+    margin: 0%;
+    
+    color: beige;
+    text-decoration: none;
+    line-height: 85px;
+    border-radius: 8px;
+    font-weight: bold;
+
+}
+section{
+display: flex;
+flex-direction: row;
+justify-content: center;
+}
+
+
+.Inicio{
+
+font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(34, 164, 151);
+    border-radius: 8px;
+    text-align: center;
+}
+.Ej1{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(79, 198, 245);
+    border-radius: 8px;
+    text-align: center;
+}
+.Ej2{
+   font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(214, 238, 126);
+border-radius: 8px;
+    text-align: center; 
+}
+.Ej3{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(245, 234, 79);
+border-radius: 8px;
+    text-align: center;
+}
+.Ej4{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(245, 159, 79);
+    border-radius: 8px;
+
+    text-align: center;
+}
+.Ej5{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(245, 105, 198);
+border-radius: 8px;
+    text-align: center;
+}
+.Ej6{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(222, 122, 124);
+border-radius: 8px;
+    text-align: center;
+}
+.Ej7{
+  font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(134, 241, 12);
+border-radius: 8px;
+    text-align: center;  
+}
+.Ej8{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(218, 155, 204);
+border-radius: 8px;
+    text-align: center;
+}
+.Ej9{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(226, 170, 105);
+border-radius: 8px;
+    text-align: center;
+}
+.Ej10{
+    font-size: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding: 10px;
+    box-shadow:2px 2px 8px;
+    background-color: rgb(230, 148, 152);
+border-radius: 8px;
+    text-align: center;
+}

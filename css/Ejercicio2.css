@@ -1,0 +1,39 @@
+header {
+  margin: 0;
+  padding: 0;
+  
+}
+body {
+  height: 100vh;
+  background: linear-gradient(to right, #71d2f0, #decce2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+}
+main{
+    background-color: #1038a5;
+    border: 1px solid #3b82f6;
+    border-radius: 6px;
+    width: 60%;
+    padding: 10px;
+    height: 43%;
+}
+h1 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 2rem;
+}
+
+section{
+    background-color: #c0d7df;
+}
+  
+  
+
+
+
+
+

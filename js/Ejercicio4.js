@@ -1,0 +1,4 @@
+document.getElementById("Cancion_1").innerHTML="Shakira_Antología:Una balada clásica llena de sentimiento, donde Shakira recuerda los momentos y aprendizajes de un amor pasado."
+document.getElementById("Cancion_2").innerHTML="Sebastián Yatra_Tacones Rojos:Una canción alegre y romántica que transmite felicidad y energía con un ritmo pegajoso."
+document.getElementById("Cancion_3").innerHTML="Morat_Besos en guerra:Un tema pop con letras intensas sobre los altibajos del amor y la lucha por mantener una relación."
+document.getElementById("Cancion_4").innerHTML="Reik_Me_Niego:Una colaboración con Ozuna y Wisin que mezcla pop y reguetón, mostrando la dificultad de olvidar a alguien."

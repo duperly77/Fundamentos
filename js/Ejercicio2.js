@@ -1,0 +1,5 @@
+document.getElementById("Desayuno").innerHTML="Desayuno: Huevos_tostadas_chocolate_con_queso "
+document.getElementById("Media_mañana").innerHTML= "Media_mañana: Fruta " 
+document.getElementById("Almuerzo").innerHTML=" Pollo_asado_al_carbon"
+document.getElementById("Media_tarde").innerHTML=" Media_Tarde: Cafe"
+document.getElementById("Cena").innerHTML=" Cena: spaguetti"
